@@ -1,0 +1,10 @@
+{
+    "Hello": {  
+        "response": "Əleyküm salam! Xoş gəlmisiniz.",
+        "enabled": true
+    },
+    "1": {
+        "response": "Product information...",
+        "enabled": true
+    }
+}
