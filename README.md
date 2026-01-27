@@ -23,8 +23,8 @@ A powerful Python-based WhatsApp automation tool for businesses that automatical
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/nerdblud/whatsapp-automation-bot.git
-cd whatsapp-automation-bot
+git clone https://github.com/nerdblud/WhatsappBot.git
+cd WhatsappBot
 ```
 
 2. **Install dependencies**
@@ -215,9 +215,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Support
 
-- 🐛 [Report a bug](https://github.com/nerdblud/ai-code-reviewer/issues)
-- 💡 [Request a feature](https://github.com/nerdblud/ai-code-reviewer/issues)
-- 📖 [Read the docs](https://github.com/nerdblud/ai-code-reviewer/wiki)
+- 🐛 [Report a bug](https://github.com/nerdblud/WhatsappBot/issues)
+- 💡 [Request a feature](https://github.com/nerdblud/WhatsappBot/issues)
+- 📖 [Read the docs](https://github.com/nerdblud/WhatsappBot/wiki)
 
 
 ---
